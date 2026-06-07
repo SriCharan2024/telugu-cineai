@@ -1,0 +1,25 @@
+.search-page { min-height: 100vh; padding-bottom: 60px; }
+.search-hero { background: linear-gradient(135deg, var(--bg2), var(--bg)); border-bottom: 1px solid var(--border); padding: 52px 0 40px; }
+.search-title { font-family: var(--font-display); font-size: clamp(1.8rem, 5vw, 3rem); font-weight: 900; letter-spacing: -0.03em; color: var(--text); margin-bottom: 6px; }
+.search-title span { color: var(--gold); font-style: italic; }
+.search-sub { color: var(--text2); font-size: 0.875rem; margin-bottom: 24px; }
+.search-form { display: flex; gap: 10px; max-width: 640px; }
+.search-input-wrap {
+  flex: 1; display: flex; align-items: center; gap: 10px;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 100px; padding: 0 12px 0 16px;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.search-input-wrap:focus-within { border-color: var(--gold); box-shadow: 0 0 0 3px var(--gold-glow); }
+.search-icon-left { color: var(--text3); flex-shrink: 0; }
+.search-input { flex: 1; background: none; border: none; outline: none; color: var(--text); font-family: var(--font-body); font-size: 0.95rem; padding: 13px 0; }
+.search-input::placeholder { color: var(--text3); }
+.search-clear-btn { background: var(--surface2); border: none; color: var(--text3); cursor: pointer; width: 25px; height: 25px; border-radius: 50%; display: grid; place-items: center; flex-shrink: 0; transition: all var(--transition); }
+.search-clear-btn:hover { background: var(--red); color: white; }
+.search-body { padding-top: 28px; }
+.search-meta { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 20px; font-size: 0.875rem; color: var(--text2); }
+.search-meta strong { color: var(--text); }
+.search-empty { text-align: center; padding: 70px 20px; }
+.search-empty h3 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+.search-empty p { color: var(--text3); }
+@media (max-width: 600px) { .search-form { flex-direction: column; } }

@@ -1,0 +1,20 @@
+.mrow { margin-bottom: 48px; }
+.mrow-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+.mrow-header-left { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.mrow-nav { display: flex; gap: 7px; }
+.mrow-nav button {
+  width: 34px; height: 34px; border-radius: 50%; background: var(--surface);
+  border: 1px solid var(--border); color: var(--text2); cursor: pointer;
+  display: grid; place-items: center; transition: all var(--transition);
+}
+.mrow-nav button:hover { background: var(--gold); color: var(--bg); border-color: var(--gold); }
+.mrow-wrap { overflow: hidden; position: relative; }
+.mrow-wrap::before, .mrow-wrap::after {
+  content: ''; position: absolute; top: 0; bottom: 0; width: 70px; pointer-events: none; z-index: 2;
+}
+.mrow-wrap::before { left: 0; background: linear-gradient(to right, var(--bg), transparent); }
+.mrow-wrap::after { right: 0; background: linear-gradient(to left, var(--bg), transparent); }
+.mrow-scroll { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 10px; scrollbar-width: none; }
+.mrow-scroll::-webkit-scrollbar { display: none; }
+.mrow-scroll .mcard { width: 150px; }
+.mrow-skeleton { width: 150px; aspect-ratio: 2/3; border-radius: var(--radius); flex-shrink: 0; }

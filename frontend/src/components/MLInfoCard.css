@@ -1,0 +1,25 @@
+.ml-info-card {
+  background: linear-gradient(135deg, var(--surface) 0%, var(--bg3) 100%);
+  border: 1px solid rgba(240,165,0,0.2); border-radius: var(--radius-lg);
+  padding: 28px; margin-bottom: 48px;
+}
+.ml-info-header { display: flex; align-items: center; gap: 14px; margin-bottom: 22px; }
+.ml-info-icon { font-size: 2.2rem; }
+.ml-info-title { font-family: var(--font-display); font-size: 1.2rem; font-weight: 700; color: var(--text); margin-bottom: 3px; }
+.ml-info-sub { font-size: 0.82rem; color: var(--gold); font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; }
+.ml-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 20px; }
+.ml-step { display: flex; gap: 12px; align-items: flex-start; }
+.ml-step-num {
+  width: 28px; height: 28px; border-radius: 50%; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--gold), var(--telugu-orange));
+  color: var(--bg); font-size: 0.8rem; font-weight: 800;
+  display: grid; place-items: center;
+}
+.ml-step strong { font-size: 0.875rem; color: var(--text); display: block; margin-bottom: 3px; }
+.ml-step p { font-size: 0.78rem; color: var(--text2); line-height: 1.5; }
+.ml-weights { display: flex; flex-wrap: wrap; gap: 8px; }
+.ml-weight-chip {
+  background: rgba(240,165,0,0.1); border: 1px solid rgba(240,165,0,0.25);
+  color: var(--gold); font-size: 0.75rem; font-weight: 700;
+  padding: 4px 12px; border-radius: 100px;
+}

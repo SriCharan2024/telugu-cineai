@@ -1,0 +1,44 @@
+.people-page { min-height: 100vh; padding-bottom: 60px; }
+.people-header { background: linear-gradient(to bottom, var(--bg2), var(--bg)); border-bottom: 1px solid var(--border); padding: 40px 0 24px; margin-bottom: 32px; }
+.people-header-inner { display: flex; align-items: center; gap: 14px; margin-bottom: 24px; }
+.people-header-icon { color: var(--gold); }
+.people-title { font-family: var(--font-display); font-size: clamp(1.6rem, 4vw, 2.5rem); font-weight: 900; letter-spacing: -0.03em; color: var(--text); }
+.people-title span { color: var(--gold); font-style: italic; }
+.people-sub { color: var(--text2); font-size: 0.875rem; margin-top: 4px; }
+.people-tabs { display: flex; gap: 8px; }
+.people-tab {
+  display: flex; align-items: center; gap: 6px;
+  background: var(--surface); border: 1px solid var(--border);
+  color: var(--text2); padding: 8px 18px; border-radius: 100px;
+  font-family: var(--font-body); font-size: 0.875rem; font-weight: 500;
+  cursor: pointer; transition: all var(--transition);
+}
+.people-tab:hover { color: var(--text); }
+.people-tab.active { background: var(--gold); color: var(--bg); border-color: var(--gold); font-weight: 700; }
+.people-body {}
+.people-grid { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 40px; }
+.person-chip {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--surface); border: 1px solid var(--border);
+  color: var(--text2); padding: 7px 14px 7px 8px; border-radius: 100px;
+  font-family: var(--font-body); font-size: 0.82rem; font-weight: 500;
+  cursor: pointer; transition: all var(--transition);
+}
+.person-chip:hover { background: var(--surface2); color: var(--text); border-color: var(--border2); }
+.person-chip.active { background: var(--gold); color: var(--bg); border-color: var(--gold); font-weight: 700; }
+.person-avatar {
+  width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--telugu-orange), var(--gold));
+  color: var(--bg); font-size: 0.75rem; font-weight: 800;
+  display: grid; place-items: center;
+}
+.person-chip.active .person-avatar { background: rgba(0,0,0,0.2); color: var(--bg); }
+.person-name { white-space: nowrap; }
+.people-results { margin-top: 8px; }
+.people-results-header { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+.people-empty { padding: 40px; text-align: center; color: var(--text2); background: var(--surface); border-radius: var(--radius); }
+.people-empty strong { color: var(--gold); }
+.people-prompt { text-align: center; padding: 60px 20px; }
+.people-prompt-icon { font-size: 3.5rem; margin-bottom: 14px; }
+.people-prompt h3 { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+.people-prompt p { color: var(--text3); font-size: 0.9rem; }

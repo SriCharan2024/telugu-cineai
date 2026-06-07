@@ -1,0 +1,64 @@
+.mcard { display: block; text-decoration: none; color: inherit; cursor: pointer; flex-shrink: 0; }
+.mcard-poster {
+  position: relative; border-radius: var(--radius); overflow: hidden; aspect-ratio: 2/3;
+  background: var(--surface); box-shadow: 0 4px 18px rgba(0,0,0,0.4);
+  transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.3s ease;
+}
+.mcard:hover .mcard-poster { transform: translateY(-6px) scale(1.02); box-shadow: 0 14px 36px rgba(0,0,0,0.6), var(--shadow-gold); }
+.mcard-poster img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+.mcard:hover .mcard-poster img { transform: scale(1.05); }
+.mcard-noposter {
+  width: 100%; height: 100%; display: grid; place-items: center;
+  background: linear-gradient(135deg, var(--surface), var(--surface2));
+  font-family: var(--font-display); font-size: 3rem; font-weight: 900; color: var(--text3); opacity: 0.4;
+}
+.mcard-rating {
+  position: absolute; top: 8px; right: 8px;
+  display: flex; align-items: center; gap: 3px;
+  background: rgba(6,8,13,0.85); backdrop-filter: blur(8px);
+  border: 1px solid; border-radius: 100px;
+  padding: 3px 7px; font-size: 0.72rem; font-weight: 700;
+}
+.mcard-similarity {
+  position: absolute; top: 8px; left: 8px;
+  background: linear-gradient(135deg, var(--gold), var(--telugu-orange));
+  color: var(--bg); font-size: 0.65rem; font-weight: 800;
+  padding: 3px 8px; border-radius: 100px;
+}
+.mcard-wl-btn {
+  position: absolute; bottom: 44px; right: 8px;
+  background: rgba(6,8,13,0.8); backdrop-filter: blur(8px);
+  border: 1px solid var(--border); color: var(--red);
+  width: 28px; height: 28px; border-radius: 50%; cursor: pointer;
+  display: grid; place-items: center; opacity: 0;
+  transition: all var(--transition);
+}
+.mcard:hover .mcard-wl-btn { opacity: 1; }
+.mcard-wl-btn.active { opacity: 1; background: var(--red); color: white; border-color: var(--red); }
+.mcard-wl-btn:hover { transform: scale(1.15); }
+.mcard-compare-btn {
+  position: absolute; bottom: 8px; right: 8px;
+  background: rgba(6,8,13,0.8); backdrop-filter: blur(8px);
+  border: 1px solid var(--border); color: var(--gold);
+  width: 28px; height: 28px; border-radius: 50%; cursor: pointer;
+  display: grid; place-items: center; opacity: 0;
+  transition: all var(--transition);
+}
+.mcard:hover .mcard-compare-btn { opacity: 1; }
+.mcard-compare-btn:hover { background: var(--gold); color: var(--bg); }
+.mcard-hover {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(6,8,13,0.97) 0%, rgba(6,8,13,0.7) 50%, transparent 100%);
+  padding: 14px; display: flex; flex-direction: column; justify-content: flex-end;
+  opacity: 0; transition: opacity 0.3s ease;
+}
+.mcard:hover .mcard-hover { opacity: 1; }
+.mcard-overview { font-size: 0.75rem; color: var(--text2); line-height: 1.5; margin-bottom: 6px; }
+.mcard-director { font-size: 0.73rem; color: var(--gold); margin-bottom: 7px; }
+.mcard-genres { display: flex; flex-wrap: wrap; gap: 4px; }
+.mcard-info { padding: 9px 2px 0; }
+.mcard-title {
+  font-family: var(--font-display); font-size: 0.9rem; font-weight: 700; color: var(--text);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; letter-spacing: -0.01em;
+}
+.mcard-meta { display: flex; align-items: center; gap: 4px; font-size: 0.75rem; color: var(--text3); margin-top: 3px; }

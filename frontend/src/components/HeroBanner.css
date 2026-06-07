@@ -1,0 +1,76 @@
+.hero-banner {
+  position: relative; height: 88vh; min-height: 540px; max-height: 800px;
+  overflow: hidden; margin-top: calc(-1 * var(--nav-h));
+}
+.hero-loading { background: var(--surface); }
+.hero-slide {
+  position: absolute; inset: 0; background-size: cover; background-position: center top;
+  opacity: 0; transition: opacity 1s ease;
+}
+.hero-slide.active { opacity: 1; }
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to right, rgba(6,8,13,0.93) 35%, transparent 75%),
+              linear-gradient(to top, var(--bg) 0%, transparent 45%);
+}
+.hero-telugu-badge {
+  position: absolute; top: 90px; right: 32px;
+  background: linear-gradient(135deg, var(--telugu-orange), var(--gold));
+  color: var(--bg); font-size: 0.75rem; font-weight: 800;
+  padding: 5px 14px; border-radius: 100px; letter-spacing: 0.05em;
+  text-transform: uppercase; z-index: 2;
+}
+.hero-content {
+  position: relative; z-index: 2; height: 100%;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding-bottom: 80px; max-width: 650px;
+}
+.hero-meta-row { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+.hero-lang-badge {
+  background: linear-gradient(135deg, var(--telugu-orange), #ff4500);
+  color: white; font-size: 0.8rem; font-weight: 700;
+  padding: 3px 12px; border-radius: 100px;
+}
+.hero-rating-chip {
+  display: flex; align-items: center; gap: 4px;
+  font-size: 0.9rem; font-weight: 700;
+}
+.hero-year { color: var(--text2); font-size: 0.85rem; }
+.hero-title {
+  font-family: var(--font-display); font-size: clamp(2rem, 5.5vw, 3.8rem);
+  font-weight: 900; letter-spacing: -0.03em; line-height: 1.05;
+  color: var(--text); margin-bottom: 12px;
+  text-shadow: 0 2px 20px rgba(0,0,0,0.5);
+}
+.hero-director { font-size: 0.9rem; color: var(--text2); margin-bottom: 12px; }
+.hero-director strong { color: var(--gold); }
+.hero-cast-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+.hero-cast-chip {
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12);
+  color: var(--text2); font-size: 0.78rem; padding: 3px 11px; border-radius: 100px;
+}
+.hero-overview { color: var(--text2); font-size: 0.95rem; line-height: 1.7; margin-bottom: 24px; max-width: 520px; }
+.hero-actions { display: flex; gap: 11px; flex-wrap: wrap; }
+.hero-dots {
+  position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%);
+  display: flex; gap: 7px; z-index: 3;
+}
+.hero-dot { width: 6px; height: 6px; border-radius: 3px; background: rgba(255,255,255,0.3); border: none; cursor: pointer; transition: all 0.3s; }
+.hero-dot.active { width: 22px; background: var(--gold); }
+.hero-arrow {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  background: rgba(6,8,13,0.6); backdrop-filter: blur(8px);
+  border: 1px solid var(--border); color: var(--text);
+  width: 42px; height: 42px; border-radius: 50%; cursor: pointer;
+  display: grid; place-items: center; z-index: 3; transition: all var(--transition);
+}
+.hero-arrow:hover { background: var(--gold); color: var(--bg); border-color: var(--gold); }
+.hero-arrow.left { left: 20px; }
+.hero-arrow.right { right: 20px; }
+@media (max-width: 768px) {
+  .hero-overlay { background: linear-gradient(to top, var(--bg) 0%, rgba(6,8,13,0.65) 60%, transparent 100%); }
+  .hero-content { max-width: 100%; padding-bottom: 55px; }
+  .hero-overview { display: none; }
+  .hero-arrow { display: none; }
+  .hero-telugu-badge { top: 80px; right: 16px; }
+}
